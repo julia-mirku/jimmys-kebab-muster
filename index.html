@@ -532,6 +532,28 @@ $$('.lauf').forEach(function(l){
   mal();
 });
 
+/* Seitliche Baender fangen keinen senkrechten Scroll ab (Trackpad diagonal) */
+$$('.spur, .leisten').forEach(function(el){
+  el.addEventListener('wheel',function(e){
+    if(e.ctrlKey || e.deltaX===0) return;
+    if(Math.abs(e.deltaY)>Math.abs(e.deltaX)){
+      e.preventDefault();
+      var f=e.deltaMode===1?16:(e.deltaMode===2?innerHeight:1);
+      window.scrollBy(0,e.deltaY*f);
+      return;
+    }
+    var lauf=el.closest('.lauf'); if(!lauf) return;
+    e.preventDefault();
+    clearTimeout(el._ruhe); el._ruhe=setTimeout(function(){el._summe=0;el._sperre=false},260);
+    if(el._sperre || Date.now()-(el._zuletzt||0)<650) return;
+    el._summe=(el._summe||0)+e.deltaX;
+    if(Math.abs(el._summe)>28){
+      el._sperre=true; el._summe=0; el._zuletzt=Date.now();
+      var k=$(e.deltaX>0?'.pfeil.r':'.pfeil.l',lauf); if(k && !k.disabled) k.click();
+    }
+  },{passive:false});
+});
+
 /* Foto gross */
 var lb=$('#lb'), lbi=$('img',lb), fotos=$$('.foto img'), aktiv=0;
 function lbZeig(i){aktiv=(i+fotos.length)%fotos.length; lbi.classList.remove('zoom'); lbi.src=fotos[aktiv].dataset.gross; lbi.alt=fotos[aktiv].alt}
