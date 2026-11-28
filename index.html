@@ -177,6 +177,9 @@ section{position:relative}
 .stimmen .spur{border-radius:16px}
 .rv{margin:0;padding:28px 30px;background:rgba(20,20,20,.5);border:1px solid #3a3c40;border-radius:16px;display:flex;flex-direction:column;min-height:300px}
 .stimmen .spur > .rv{flex-basis:100%}
+@media (hover:hover){.rv:hover{border-color:rgba(184,137,90,.55);box-shadow:0 0 24px rgba(184,137,90,.12)} .weg:hover img{transform:scale(1.03)}}
+.rv{transition:border-color .25s,box-shadow .25s}
+.weg img{transition:transform .6s ease}
 .rv .stars{color:#E8B04A;letter-spacing:3px;font-size:18px}
 .rv blockquote{margin:14px 0 18px;font-size:18.5px;line-height:1.5;color:var(--licht)}
 .rv figcaption{margin-top:auto;color:var(--leise);font-size:14px}
