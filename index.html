@@ -8,7 +8,7 @@
 <title>JIMMYS Kebab &amp; Co · Winterthur</title>
 <meta name="description" content="Knusprig gebacken, mit Sorgfalt gefüllt: Jimmys Kebab &amp; Co an der Technikumstrasse 12 in Winterthur. Holz, Leder, warmes Licht – Freitag und Samstag bis 01:00.">
 <meta name="theme-color" content="#25272a">
-<script>(function(){var v="c";document.documentElement.setAttribute("data-bg",v);/*STEIN_B_FEST*//*STIL30*/var sl="0";try{var q3=new URLSearchParams(location.search).get("stil");if(/^[0-3]$/.test(q3||"")){sl=q3;localStorage.setItem("jimmys-stil",q3)}else{var l3=localStorage.getItem("jimmys-stil");if(/^[0-3]$/.test(l3||""))sl=l3}}catch(e){}document.documentElement.setAttribute("data-stil",sl);document.documentElement.setAttribute("data-stein",sl==="0"?"b":"a");var a="old";try{var q=new URLSearchParams(location.search).get("ansicht");if(q==="new"||q==="old"){a=q;localStorage.setItem("jimmys-ansicht",q)}else{var l=localStorage.getItem("jimmys-ansicht");if(l==="new"||l==="old")a=l}}catch(e){}document.documentElement.setAttribute("data-v",a)})();</script>
+<script>/*FINAL30*/(function(){var d=document.documentElement;d.setAttribute("data-bg","c");d.setAttribute("data-v","new");d.setAttribute("data-stil","1");d.setAttribute("data-stein","a")})();</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2325272a'/%3E%3Cpath d='M38 14v24c0 8-5 12-12 12-4 0-7-1-9-3' fill='none' stroke='%23F4F1EA' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -494,7 +494,6 @@ html[data-stil="1"] main{counter-reset:abs}
 html[data-stil="1"] main > .abschnitt{padding:22px 0;counter-increment:abs}
 html[data-stil="1"] main > .abschnitt:first-of-type{padding-top:44px}
 html[data-stil="1"] main > .abschnitt > .wrap{position:relative;background:#121314;border-radius:30px;padding:72px 60px 64px;box-shadow:0 50px 90px -50px rgba(0,0,0,.95),inset 0 0 0 1px rgba(255,255,255,.05)}
-html[data-stil="1"] main > .abschnitt > .wrap::before{content:counter(abs,decimal-leading-zero);position:absolute;right:44px;top:22px;font:800 150px/1 var(--uhr);letter-spacing:-.04em;color:rgba(184,137,90,.07);pointer-events:none}
 html[data-stil="1"] main > .abschnitt > .wrap::after{content:"";position:absolute;left:60px;top:0;width:140px;height:4px;border-radius:0 0 4px 4px;background:#c4452f;box-shadow:0 0 22px 2px rgba(214,90,50,.55)}
 html[data-stil="1"] .kick{display:inline-flex;align-items:center;gap:10px}
 html[data-stil="1"] .kick::before{content:"";width:8px;height:8px;border-radius:50%;background:#e0703a;box-shadow:0 0 10px 2px rgba(224,112,58,.7)}
@@ -510,7 +509,6 @@ html.st-js[data-stil="1"] main > .abschnitt > .wrap.st-auf:not(.st-da){opacity:0
 @media (max-width:760px){
   html[data-stil="1"] main > .abschnitt{padding:12px 0}
   html[data-stil="1"] main > .abschnitt > .wrap{border-radius:22px;padding:48px 18px 36px;margin:0 8px;width:auto}
-  html[data-stil="1"] main > .abschnitt > .wrap::before{font-size:84px;right:16px;top:14px}
   html[data-stil="1"] main > .abschnitt > .wrap::after{left:18px;width:90px}
 }
 
@@ -766,7 +764,6 @@ html.st-js[data-stil="3"] .tafel.st-auf:not(.st-da),html.st-js[data-stil="3"] .f
   <p>Fragen zum Datenschutz: <a href="tel:+41522142323">052 214 23 23</a></p>
 </dialog>
 
-<div class="ansicht" role="group" aria-label="Ansicht wählen"><span>Ansicht</span><button type="button" data-a="old">OLD</button><button type="button" data-a="new">NEW</button><i class="trenn" aria-hidden="true"></i><span>Stil</span><button type="button" data-st="0">Jetzt</button><button type="button" data-st="1">1</button><button type="button" data-st="2">2</button><button type="button" data-st="3">3</button></div>
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto gross">
   <button class="zu" type="button" aria-label="Schliessen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
   <button class="pfeil l" type="button" aria-label="Vorheriges Foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button>
